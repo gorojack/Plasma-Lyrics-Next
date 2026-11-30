@@ -33,14 +33,15 @@ jobs:
 
       - name: Package Artifacts
         run: |
-          cmake --install build --prefix "${{ github.workspace }}/staging"
+          cmake --install build --prefix "$PWD/staging"
           mkdir -p dist
-          PKG_DIR="staging/share/plasma/plasmoids/com.github.gorojack.lyricsnext"
+          DIST_DIR="$PWD/dist"
+          PKG_DIR="$PWD/staging/share/plasma/plasmoids/com.github.gorojack.lyricsnext"
 
-          tar -czf dist/plasma-lyrics-next-linux-x86_64.tar.gz \
-            -C staging/share/plasma/plasmoids com.github.gorojack.lyricsnext
+          tar -czf "$DIST_DIR/plasma-lyrics-next-linux-x86_64.tar.gz" \
+            -C "$PWD/staging/share/plasma/plasmoids" com.github.gorojack.lyricsnext
 
-          (cd "$PKG_DIR" && zip -r "${{ github.workspace }}/dist/com.github.gorojack.lyricsnext-linux-x86_64.plasmoid" .)
+          (cd "$PKG_DIR" && zip -r "$DIST_DIR/com.github.gorojack.lyricsnext-linux-x86_64.plasmoid" .)
 
       - name: Upload Build Artifacts
         uses: actions/upload-artifact@v4
