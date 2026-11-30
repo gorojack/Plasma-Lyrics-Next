@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+
+    <group name="Appearance">
+        <entry name="showAlbumArt" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="albumArtShape" type="String">
+            <default>rounded</default>
+        </entry>
+        <entry name="rotateAlbumArt" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="showTrackTitle" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="showArtist" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="trackInfoLayout" type="String">
+            <default>inline</default>
+        </entry>
+        <entry name="showControls" type="String">
+            <default>hover</default>
+        </entry>
+        <entry name="showLyrics" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="hideWhenNoLyrics" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="showTranslation" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="lyricsDisplayMode" type="String">
+            <default>inlineBilingual</default>
+        </entry>
+        <entry name="lyricsTransitionEffect" type="String">
+            <default>slide</default>
+        </entry>
+        <entry name="karaokeHighlight" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="showDuration" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="showProgressBar" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="panelMaxWidth" type="Int">
+            <default>420</default>
+        </entry>
+        <entry name="panelFixedWidth" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="elementSpacing" type="Int">
+            <default>8</default>
+        </entry>
+        <entry name="backgroundStyle" type="String">
+            <default>transparent</default>
+        </entry>
+        <entry name="backgroundOpacity" type="Double">
+            <default>0.35</default>
+        </entry>
+        <entry name="textAlignment" type="String">
+            <default>left</default>
+        </entry>
+        <entry name="marqueeEnabled" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="marqueeSpeed" type="Int">
+            <default>35</default>
+        </entry>
+        <entry name="useThemeColors" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="useSystemFont" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="lyricsFontFamily" type="String">
+            <default></default>
+        </entry>
+        <entry name="lyricsFontSize" type="Int">
+            <default>11</default>
+        </entry>
+        <entry name="lyricsBold" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="lyricsColor" type="String">
+            <default>#ffffff</default>
+        </entry>
+        <entry name="translationFontSize" type="Int">
+            <default>9</default>
+        </entry>
+        <entry name="translationColor" type="String">
+            <default>#b0b0b0</default>
+        </entry>
+        <entry name="trackInfoFontSize" type="Int">
+            <default>10</default>
+        </entry>
+        <entry name="trackInfoColor" type="String">
+            <default>#d0d0d0</default>
+        </entry>
+    </group>
+
+    <group name="Sources">
+        <entry name="providerOrder" type="String">
+            <default>local,lrclib,netease,qqmusic</default>
+        </entry>
+        <entry name="cacheEnabled" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="offsetStepMs" type="Int">
+            <default>500</default>
+        </entry>
+        <entry name="globalOffsetMs" type="Int">
+            <default>150</default>
+        </entry>
+    </group>
+
+    <group name="Behavior">
+        <entry name="language" type="String">
+            <default>system</default>
+        </entry>
+        <entry name="idleBehavior" type="String">
+            <default>hide</default>
+        </entry>
+        <entry name="ignoredPlayers" type="String">
+            <default>firefox,chromium,google-chrome,chrome,plasma-browser-integration,brave</default>
+        </entry>
+        <entry name="leftClickAction" type="String">
+            <default>popup</default>
+        </entry>
+        <entry name="middleClickAction" type="String">
+            <default>playPause</default>
+        </entry>
+        <entry name="wheelAction" type="String">
+            <default>offset</default>
+        </entry>
+    </group>
+</kcfg>

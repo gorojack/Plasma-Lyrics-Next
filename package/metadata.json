@@ -1,0 +1,26 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "1937047112@qq.com",
+                "Name": "gorojack"
+            }
+        ],
+        "BugReportUrl": "https://github.com/gorojack/Plasma-Lyrics-Next/issues",
+        "Category": "Multimedia",
+        "Description": "Display synchronized media lyrics, translation, track info and playback controls in the Plasma Panel",
+        "Description[zh_CN]": "在 KDE Plasma Panel 上显示同步歌词、翻译、歌曲信息与播放控制",
+        "Icon": "view-media-lyrics",
+        "Id": "com.github.gorojack.lyricsnext",
+        "License": "GPL-3.0-or-later",
+        "Name": "Plasma Lyrics Next",
+        "Name[zh_CN]": "Plasma 桌面歌词",
+        "Version": "0.1.0",
+        "Website": "https://github.com/gorojack/Plasma-Lyrics-Next"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-Provides": [
+        "org.kde.plasma.multimediacontrols"
+    ]
+}
