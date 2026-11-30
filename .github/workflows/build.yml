@@ -1,0 +1,55 @@
+name: Build & Package
+
+on:
+  push:
+    branches: [ main, master ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: archlinux:latest
+
+    steps:
+      - name: Install dependencies
+        run: |
+          pacman -Syu --noconfirm --needed \
+            git cmake ninja gcc qt6-base qt6-declarative zip tar
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure & Build
+        run: |
+          cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON
+          cmake --build build
+
+      - name: Run Tests
+        run: |
+          ctest --test-dir build --output-on-failure
+
+      - name: Package Artifacts
+        run: |
+          cmake --install build --prefix "${{ github.workspace }}/staging"
+          mkdir -p dist
+          PKG_DIR="staging/share/plasma/plasmoids/com.github.gorojack.lyricsnext"
+
+          tar -czf dist/plasma-lyrics-next-linux-x86_64.tar.gz \
+            -C staging/share/plasma/plasmoids com.github.gorojack.lyricsnext
+
+          (cd "$PKG_DIR" && zip -r "${{ github.workspace }}/dist/com.github.gorojack.lyricsnext-linux-x86_64.plasmoid" .)
+
+      - name: Upload Build Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: plasma-lyrics-next-x86_64
+          path: dist/*
+
+      - name: Create Release on Tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*
