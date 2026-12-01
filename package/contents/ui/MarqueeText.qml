@@ -37,7 +37,7 @@ Item {
     readonly property real overflowWidth: Math.max(0, totalContentWidth - width)
 
     clip: true
-    implicitHeight: textRow.implicitHeight
+    implicitHeight: Math.max(baseText.implicitHeight, suffixLabel.visible ? suffixLabel.implicitHeight : 0)
     implicitWidth: totalContentWidth
 
     Item {
@@ -64,6 +64,8 @@ Item {
             }
 
             Item {
+                implicitWidth: baseText.implicitWidth
+                implicitHeight: baseText.implicitHeight
                 width: baseText.implicitWidth
                 height: parent.height
 

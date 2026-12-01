@@ -16,6 +16,11 @@ PlasmoidItem {
         ? PlasmaCore.Types.HiddenStatus
         : PlasmaCore.Types.ActiveStatus
 
+    toolTipMainText: Plasmoid.formFactor === PlasmaCore.Types.Planar
+        ? ""
+        : (mprisController.hasPlayer && mprisController.title.length > 0 ? mprisController.title : "")
+    toolTipSubText: ""
+
     Binding {
         target: Translator
         property: "languageMode"

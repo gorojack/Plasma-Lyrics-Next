@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <!-- Background squircle gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="55%" stop-color="#131c31"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+
+    <!-- Subtle ambient Plasma glow -->
+    <radialGradient id="glowGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#3daee9" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#6366f1" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Vinyl disc gradient -->
+    <linearGradient id="vinylGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <!-- Active lyric highlight gradient (KDE Breeze Blue -> Indigo) -->
+    <linearGradient id="activeLyricGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3daee9"/>
+      <stop offset="60%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+
+    <!-- Soft drop shadow for foreground card/bars -->
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#020617" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- App Icon Squircle -->
+  <rect x="12" y="12" width="232" height="232" rx="52" fill="url(#bgGrad)" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>
+  <rect x="12" y="12" width="232" height="232" rx="52" fill="url(#glowGrad)"/>
+
+  <!-- Vinyl Record (Left / Back) -->
+  <g transform="translate(96, 128)" filter="url(#softShadow)">
+    <circle cx="0" cy="0" r="64" fill="url(#vinylGrad)" stroke="#3daee9" stroke-opacity="0.35" stroke-width="2"/>
+    <!-- Vinyl grooves -->
+    <circle cx="0" cy="0" r="52" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="41" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1.5"/>
+    <!-- Center Plasma label -->
+    <circle cx="0" cy="0" r="24" fill="url(#activeLyricGrad)"/>
+    <circle cx="0" cy="0" r="7" fill="#0f172a"/>
+  </g>
+
+  <!-- Floating Glass Lyric Card (Right / Front) -->
+  <g filter="url(#softShadow)">
+    <rect x="92" y="68" width="128" height="120" rx="22" fill="#0f172a" fill-opacity="0.82" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+
+    <!-- Top Lyric Line (Inactive) -->
+    <rect x="112" y="92" width="70" height="10" rx="5" fill="#e2e8f0" fill-opacity="0.32"/>
+
+    <!-- Middle Lyric Line (Active Karaoke Highlight) -->
+    <rect x="112" y="118" width="90" height="14" rx="7" fill="#e2e8f0" fill-opacity="0.18"/>
+    <rect x="112" y="118" width="64" height="14" rx="7" fill="url(#activeLyricGrad)"/>
+
+    <!-- Translation / Sub-lyric Line -->
+    <rect x="112" y="142" width="54" height="8" rx="4" fill="#94a3b8" fill-opacity="0.55"/>
+
+    <!-- Bottom Lyric Line (Next) -->
+    <rect x="112" y="160" width="78" height="8" rx="4" fill="#e2e8f0" fill-opacity="0.22"/>
+  </g>
+
+  <!-- Musical Note Accent (Top Right) -->
+  <g transform="translate(184, 46)" filter="url(#softShadow)">
+    <circle cx="8" cy="24" r="7" fill="#38bdf8"/>
+    <path d="M13 24 V6 L28 2 V10 L15 13.5 V24 Z" fill="#38bdf8"/>
+  </g>
+</svg>

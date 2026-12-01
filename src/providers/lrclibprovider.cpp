@@ -11,7 +11,7 @@
 namespace LyricsNext {
 
 namespace {
-constexpr auto UserAgent = "Plasma-Lyrics-Next/0.1.0";
+constexpr auto UserAgent = "Plasma-Lyrics-Next/0.1.1";
 } // namespace
 
 LrclibProvider::LrclibProvider(QNetworkAccessManager *nam, QObject *parent)

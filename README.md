@@ -7,6 +7,9 @@ A KDE Plasma 6 Panel widget (Plasmoid) that displays synchronized & word-by-word
 ### Panel View
 ![Panel View](docs/assets/pannel_01.png)
 
+### Desktop Widget View (Adaptive Sizes)
+![Desktop Widget View](docs/assets/widget_01.png)
+
 ### Full Lyrics Popup
 | Synced Lyrics | Controls & Switcher |
 | :---: | :---: |

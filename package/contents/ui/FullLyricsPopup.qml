@@ -48,11 +48,12 @@ Item {
                     visible: status === Image.Ready
                 }
 
-                Kirigami.Icon {
+                Image {
                     anchors.centerIn: parent
-                    width: 32
-                    height: 32
-                    source: "view-media-lyrics"
+                    width: 36
+                    height: 36
+                    source: Qt.resolvedUrl("../icons/logo.svg")
+                    fillMode: Image.PreserveAspectFit
                     visible: !popupArt.visible
                 }
             }
